@@ -8,6 +8,10 @@
     flex-direction: column;
     /* // */
     padding: 2rem;
+    background-image: url(./img/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
 }
 
 
@@ -42,6 +46,14 @@
     font-family: 'Paperlogy-8ExtraBold';
     margin: 1rem 0 0;
     color: #ffffff;
+    text-indent: -99999px;
+    overflow: hidden;
+    width: 436px;
+    height: 85px;
+    background-image: url(./img/logo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
 }
 
 .draw p {
@@ -119,8 +131,12 @@
     width: 100%;
     color: #ffffff;
     margin: 0 auto;
+    background-color: #f8b1d1;
 }
 
+.draw-contents>div>ul>li.high-bg {
+    background-color: #8b9be8!important;
+}
 
 .gradient1 {
     background: #85D8EA;
@@ -315,10 +331,12 @@
 .copy {
     position: absolute;
     right: 1em;
+    left: 1em;
+    text-align: center;
     bottom: 1em;
     font-size: 10px;
     color: #ffffff;
-    opacity: 0.75;
+    opacity: 0.25;
 }
 
 .spinning {

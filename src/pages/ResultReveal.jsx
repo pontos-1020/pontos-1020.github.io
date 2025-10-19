@@ -2,7 +2,6 @@ import React, { useState, useEffect, useCallback } from 'react';
 import Confetti from 'react-confetti';
 import useDrawStore from '../store/useDrawStore';
 import ShippingFormModal from './ShippingFormModal';
-import ImageCaptureQR from '../components/ImageCaptureQR';
 
 
 function ResultReveal({ results, onFinish }) {
@@ -109,9 +108,6 @@ function ResultReveal({ results, onFinish }) {
                     <button className={`go-draw no-capture`} onClick={handleShowSummary} style={{ width: 260 }}>
                         전체 결과 보기
                     </button>
-                    {results.some((r, i) => isHighRank(r) && revealed.includes(i)) && (
-                        <ImageCaptureQR revealedIndexes={revealed} results={results} />
-                    )}
                 </div>
             ) : (
                 <div>
